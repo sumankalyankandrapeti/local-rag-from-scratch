@@ -25,5 +25,7 @@ streamlit run app.py
 ```
 Click **Re-index docs/ folder** in the sidebar, then ask questions grounded in your docs.
 
+![Demo](docs/demo.png)
+
 ## Security Notes
 No AWS credentials or local vector indexes (`chroma_db/`) are committed to this repository.
