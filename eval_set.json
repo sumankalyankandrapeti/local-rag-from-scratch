@@ -1,0 +1,107 @@
+[
+  {
+    "id": "q1",
+    "question": "What two retrieval signals does hybrid search combine?",
+    "expected_source": "rag_notes.md",
+    "expected_keywords": ["BM25", "vector"],
+    "reference_answer": "Hybrid search combines dense vector similarity with BM25 keyword search."
+  },
+  {
+    "id": "q2",
+    "question": "What value of k is used in the Reciprocal Rank Fusion formula?",
+    "expected_source": "rag_notes.md",
+    "expected_keywords": ["60"],
+    "reference_answer": "Reciprocal Rank Fusion uses 1 / (k + rank) with k = 60."
+  },
+  {
+    "id": "q3",
+    "question": "Which exact error code is given as an example where BM25 excels?",
+    "expected_source": "rag_notes.md",
+    "expected_keywords": ["ERR-429-THROTTLE"],
+    "reference_answer": "BM25 catches exact error codes such as ERR-429-THROTTLE."
+  },
+  {
+    "id": "q4",
+    "question": "What chunk size and overlap are recommended for technical docs?",
+    "expected_source": "rag_notes.md",
+    "expected_keywords": ["200", "300", "35", "45"],
+    "reference_answer": "200 to 300 words per chunk with 35 to 45 words of overlap."
+  },
+  {
+    "id": "q5",
+    "question": "Why do we normalize Titan Text Embeddings v2 vectors?",
+    "expected_source": "rag_notes.md",
+    "expected_keywords": ["direction", "length"],
+    "reference_answer": "Normalizing ensures cosine similarity measures direction (meaning) rather than text length."
+  },
+  {
+    "id": "q6",
+    "question": "What temperature range is recommended for factual Q&A?",
+    "expected_source": "rag_notes.md",
+    "expected_keywords": ["0.0", "0.15"],
+    "reference_answer": "Keep temperature low, between 0.0 and 0.15, for factual grounded Q&A."
+  },
+  {
+    "id": "q7",
+    "question": "What HTTP status code is returned when prompt injection is detected?",
+    "expected_source": "guardrails_api.md",
+    "expected_keywords": ["400"],
+    "reference_answer": "The FastAPI endpoint returns HTTP 400 before calling Bedrock."
+  },
+  {
+    "id": "q8",
+    "question": "What status code does the API return if input text is shorter than 10 characters?",
+    "expected_source": "guardrails_api.md",
+    "expected_keywords": ["422"],
+    "reference_answer": "FastAPI input validation returns HTTP 422 when text is shorter than 10 characters."
+  },
+  {
+    "id": "q9",
+    "question": "How are credit card-like digit sequences masked before calling Bedrock?",
+    "expected_source": "guardrails_api.md",
+    "expected_keywords": ["[REDACTED_CARD]"],
+    "reference_answer": "13-to-16 digit card-like sequences are replaced with [REDACTED_CARD]."
+  },
+  {
+    "id": "q10",
+    "question": "Which environment variable enables managed Amazon Bedrock Guardrails?",
+    "expected_source": "guardrails_api.md",
+    "expected_keywords": ["BEDROCK_GUARDRAIL_ID"],
+    "reference_answer": "Setting BEDROCK_GUARDRAIL_ID activates managed Bedrock Guardrails alongside local checks."
+  },
+  {
+    "id": "q11",
+    "question": "How does the API guarantee valid JSON instead of relying on prompt wording?",
+    "expected_source": "guardrails_api.md",
+    "expected_keywords": ["toolChoice", "Pydantic", "model_validate"],
+    "reference_answer": "It exports a Pydantic JSON schema, forces Bedrock to invoke it via toolChoice, and validates with model_validate()."
+  },
+  {
+    "id": "q12",
+    "question": "What is the SQS visibility timeout and maxReceiveCount for the ingestion queue?",
+    "expected_source": "aws_serverless_notes.md",
+    "expected_keywords": ["180", "3"],
+    "reference_answer": "The rag-ingest-queue uses a visibility timeout of 180 seconds and maxReceiveCount of 3 before moving messages to rag-ingest-dlq."
+  },
+  {
+    "id": "q13",
+    "question": "How does the URL Shortener avoid race conditions when counting clicks?",
+    "expected_source": "aws_serverless_notes.md",
+    "expected_keywords": ["if_not_exists", "atomic"],
+    "reference_answer": "It uses a DynamoDB atomic UpdateExpression with if_not_exists(clicks, :zero) + :inc."
+  },
+  {
+    "id": "q14",
+    "question": "Where must tenant_id filtering happen in a multi-tenant RAG system?",
+    "expected_source": "aws_serverless_notes.md",
+    "expected_keywords": ["BEFORE"],
+    "reference_answer": "Apply tenant_id filtering BEFORE vector similarity scoring, never after generation."
+  },
+  {
+    "id": "q15",
+    "question": "Why can Amazon OpenSearch Serverless surprise learners on their AWS bill?",
+    "expected_source": "aws_serverless_notes.md",
+    "expected_keywords": ["OCU", "baseline"],
+    "reference_answer": "It runs a minimum OCU baseline cost instead of scaling down to zero when idle."
+  }
+]

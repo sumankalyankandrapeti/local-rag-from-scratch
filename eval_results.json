@@ -1,0 +1,344 @@
+[
+  {
+    "mode": "dense",
+    "recall_at_k": 100.0,
+    "mrr": 1.0,
+    "faithfulness": 4.8,
+    "relevance": 4.87,
+    "details": [
+      {
+        "id": "q1",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q2",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q3",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q4",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q5",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q6",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q7",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q8",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q9",
+        "hit_rank": 1,
+        "faithfulness": 2,
+        "relevance": 3,
+        "reason": "The answer partially addresses the question but contains a hallucination about the documents."
+      },
+      {
+        "id": "q10",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q11",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer accurately reflects the context and directly addresses the question without any hallucinations."
+      },
+      {
+        "id": "q12",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer accurately reflects the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q13",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q14",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The assistant's answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q15",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "recall_at_k": 100.0,
+    "mrr": 1.0,
+    "faithfulness": 4.67,
+    "relevance": 4.67,
+    "details": [
+      {
+        "id": "q1",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q2",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q3",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q4",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q5",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and accurately addresses the question."
+      },
+      {
+        "id": "q6",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q7",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q8",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q9",
+        "hit_rank": 1,
+        "faithfulness": 2,
+        "relevance": 2,
+        "reason": "The answer acknowledges the masking of card-like sequences but does not address the specific process before calling Bedrock."
+      },
+      {
+        "id": "q10",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q11",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and accurately addresses the question."
+      },
+      {
+        "id": "q12",
+        "hit_rank": 1,
+        "faithfulness": 3,
+        "relevance": 3,
+        "reason": "The answer is partially correct but contains inaccuracies regarding the maxReceiveCount."
+      },
+      {
+        "id": "q13",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and accurately addresses the question."
+      },
+      {
+        "id": "q14",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q15",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer accurately reflects the context and directly addresses the question."
+      }
+    ]
+  },
+  {
+    "mode": "hybrid_rerank",
+    "recall_at_k": 100.0,
+    "mrr": 0.967,
+    "faithfulness": 4.67,
+    "relevance": 4.73,
+    "details": [
+      {
+        "id": "q1",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and accurately addresses the question."
+      },
+      {
+        "id": "q2",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q3",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q4",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q5",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and accurately addresses the question."
+      },
+      {
+        "id": "q6",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and accurately addresses the question."
+      },
+      {
+        "id": "q7",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q8",
+        "hit_rank": 2,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and accurately addresses the question."
+      },
+      {
+        "id": "q9",
+        "hit_rank": 1,
+        "faithfulness": 2,
+        "relevance": 2,
+        "reason": "The answer acknowledges the masking but does not provide specific details about the process before calling Bedrock."
+      },
+      {
+        "id": "q10",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and directly addresses the question."
+      },
+      {
+        "id": "q11",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the retrieved context and accurately addresses the question."
+      },
+      {
+        "id": "q12",
+        "hit_rank": 1,
+        "faithfulness": 3,
+        "relevance": 4,
+        "reason": "The answer is mostly accurate but incorrectly states that maxReceiveCount is for the DLQ instead of the ingestion queue."
+      },
+      {
+        "id": "q13",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The assistant answer accurately reflects the context and directly addresses the question."
+      },
+      {
+        "id": "q14",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer is fully supported by the context and directly addresses the question."
+      },
+      {
+        "id": "q15",
+        "hit_rank": 1,
+        "faithfulness": 5,
+        "relevance": 5,
+        "reason": "The answer accurately reflects the retrieved context and directly addresses the question."
+      }
+    ]
+  }
+]
